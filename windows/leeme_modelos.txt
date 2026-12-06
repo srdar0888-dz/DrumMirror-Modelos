@@ -1,0 +1,13 @@
+﻿DrumMirror Modelos 1.0
+
+Instala los modelos de inteligencia artificial que usa DrumMirror:
+- Demucs v4 (htdemucs_ft, batería) - Alexandre Défossez / Meta
+- DrumSep (MDX23C) - aufr33 & jarredou
+
+Estos modelos NO son de TheDZ: pertenecen a sus autores y se usan con crédito,
+gratis y SOLO para fines no comerciales. Convertidos a ONNX (mismos pesos).
+Necesitas tener instalado también DrumMirror (el otro instalador).
+
+These AI models do NOT belong to TheDZ. They belong to their authors and are used
+with credit, free of charge, for non-commercial purposes only.
+Contacto / contact: srdar0888@gmail.com
